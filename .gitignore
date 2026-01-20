@@ -1,0 +1,13 @@
+# Power BI temporary and cache files
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS files (harmless even on Windows)
+.DS_Store
+
+# Backup files
+*.bak
